@@ -1,0 +1,33 @@
+.frame-container {
+  background-color: white;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.box {
+  background-color: #d9d9d9;
+  position: absolute;
+  height: 94px;
+  width: 115px;
+}
+
+.box-1 {
+  left: 130px;
+  top: 44px;
+}
+
+.box-2 {
+  left: 358px;
+  top: 171px;
+}
+
+.box-3 {
+  left: 54px;
+  top: 308px;
+}
+
+.box-4 {
+  left: 292px;
+  top: 413px;
+}

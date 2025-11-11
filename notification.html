@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notification Component Preview</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    /* Notification Container */
+    .notification-container {
+      background-color: #ffffff;
+      border: 1px solid #e8ecf0;
+      border-radius: 4px;
+      box-sizing: border-box;
+      display: flex;
+      gap: 4px;
+      align-items: flex-start;
+      padding: 4px 4px 12px 12px;
+      position: relative;
+      max-width: 450px;
+    }
+
+    /* Icon Container */
+    .icon-container {
+      box-sizing: border-box;
+      display: flex;
+      gap: 4px;
+      align-items: flex-start;
+      padding: 8px 0 0 0;
+      flex-shrink: 0;
+    }
+
+    .info-icon {
+      position: relative;
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+    }
+
+    .info-icon img {
+      display: block;
+      max-width: none;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Content Area */
+    .content {
+      flex-basis: 0;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      align-items: flex-start;
+      line-height: 20px;
+      min-height: 1px;
+      min-width: 1px;
+      overflow: hidden;
+      padding: 6px 0 0 0;
+      position: relative;
+      flex-shrink: 0;
+      font-size: 13px;
+      color: #11171c;
+    }
+
+    .title {
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 20px;
+      position: relative;
+      flex-shrink: 0;
+      width: 100%;
+      margin: 0;
+    }
+
+    .description {
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 20px;
+      position: relative;
+      flex-shrink: 0;
+      width: 100%;
+      margin: 0;
+    }
+
+    /* Close Button */
+    .close-button {
+      box-sizing: border-box;
+      display: flex;
+      height: 32px;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 0 8px;
+      position: relative;
+      border-radius: 4px;
+      flex-shrink: 0;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .close-button:hover {
+      background-color: rgba(0, 0, 0, 0.05);
+    }
+
+    .icon-wrapper {
+      position: relative;
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+    }
+
+    .icon-wrapper img {
+      display: block;
+      max-width: none;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="notification-container" data-name="Type=Info, Description=True" data-node-id="2976:100">
+    <div class="icon-container" data-name="icon" data-node-id="11309:35421">
+      <div class="info-icon" data-name="infoFilledIcon" data-node-id="1707:5">
+        <img alt="" src="http://localhost:3845/assets/a496d582ee069971e1fd0846e2a0ad9647c68dd1.svg">
+      </div>
+    </div>
+    <div class="content" data-name="content" data-node-id="2976:110">
+      <p class="title" data-node-id="2976:108">
+        Info notification (top right)
+      </p>
+      <p class="description" data-node-id="2976:111">
+        Optional description to clarify notification. Supports multiple lines of text.
+      </p>
+    </div>
+    <div class="close-button" data-name="Size=Default, State=Default" data-node-id="2742:12396">
+      <div class="icon-wrapper" data-name="icon" data-node-id="2742:12394">
+        <img alt="" src="http://localhost:3845/assets/58612a5f21c7fc3793df12eb828547250b3e258f.svg">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

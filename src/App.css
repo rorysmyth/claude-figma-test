@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background-secondary);
+}
+
+.app-header {
+  height: 48px;
+  background-color: var(--background-primary);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-md);
+  flex-shrink: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.app-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.breadcrumb-separator {
+  color: var(--border);
+  font-size: 14px;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.header-right {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.header-button {
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+  font-weight: var(--font-title-5-weight);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid;
+}
+
+.header-button.secondary {
+  background-color: var(--action-default-background-default);
+  color: var(--action-default-text-default);
+  border-color: var(--action-default-border-default);
+}
+
+.header-button.secondary:hover {
+  background-color: var(--action-default-background-hover);
+  border-color: var(--action-default-border-hover);
+  color: var(--action-default-text-hover);
+}
+
+.header-button.primary {
+  background-color: var(--action-primary-background-default);
+  color: var(--action-primary-text);
+  border-color: var(--action-primary-background-default);
+}
+
+.header-button.primary:hover {
+  background-color: var(--action-primary-background-hover);
+  border-color: var(--action-primary-background-hover);
+}
+
+/* Common panel styles */
+.panel-header {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panel-title {
+  font-size: var(--font-title-4-size);
+  font-weight: var(--font-title-4-weight);
+  color: var(--text-primary);
+  margin: 0;
+}

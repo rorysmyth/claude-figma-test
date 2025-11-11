@@ -1,0 +1,352 @@
+.center-panel {
+  height: 100%;
+  background-color: var(--background-primary);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-family-text);
+}
+
+.flow-container {
+  flex: 1;
+  position: relative;
+}
+
+/* DAG Node Wrapper */
+.dag-node-wrapper {
+  position: relative;
+  width: 300px;
+  max-width: 300px;
+  text-align: left;
+}
+
+/* Node Label (above node) */
+.node-label-top {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+}
+
+.node-label-text {
+  flex: 1;
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: var(--font-paragraph-weight);
+  line-height: 16px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Node Container */
+.dag-node-container {
+  background-color: var(--background-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+  position: relative;
+  border-radius: var(--border-radius-sm);
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Default state - no shadow */
+.dag-node-container:not(.selected) {
+  box-shadow: none;
+}
+
+/* Hover state */
+.dag-node-container:hover:not(.selected) {
+  background-image: linear-gradient(90deg, rgba(34, 114, 180, 0.08) 0%, rgba(34, 114, 180, 0.08) 100%),
+                    linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%);
+  box-shadow: 0px 3px 6px 0px rgba(0, 0, 0, 0.05);
+}
+
+/* Selected state */
+.dag-node-container.selected {
+  background-image: linear-gradient(90deg, rgba(34, 114, 180, 0.16) 0%, rgba(34, 114, 180, 0.16) 100%),
+                    linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%);
+  box-shadow: 0px 2px 16px 0px rgba(0, 0, 0, 0.08);
+}
+
+/* Inner Container */
+.dag-node-inner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+  padding: var(--spacing-sm);
+  position: relative;
+  width: 100%;
+}
+
+/* Top Content Row */
+.dag-node-top {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+/* Icon Slot */
+.dag-node-icon-slot {
+  background-color: var(--background-secondary);
+  box-sizing: border-box;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 4px;
+  position: relative;
+  border-radius: var(--border-radius-sm);
+  flex-shrink: 0;
+}
+
+.dag-node-icon {
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: var(--grey-500);
+}
+
+/* Table Name/Title */
+.dag-node-title {
+  flex: 1;
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+  font-weight: var(--font-title-4-weight);
+  line-height: var(--font-paragraph-line-height);
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 0;
+  min-width: 0;
+}
+
+/* Status Icon Slot */
+.dag-node-status-slot {
+  box-sizing: border-box;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 4px;
+  position: relative;
+  border-radius: var(--border-radius-sm);
+  flex-shrink: 0;
+}
+
+.dag-node-status-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+/* Extended Content */
+.dag-node-extended {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+}
+
+/* Divider */
+.dag-node-divider {
+  background-color: var(--border);
+  height: 1px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Checks Section */
+.dag-node-checks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+}
+
+.dag-node-checks-row {
+  display: flex;
+  gap: var(--spacing-xs);
+  align-items: center;
+  position: relative;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.dag-node-checks-label {
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: var(--font-paragraph-weight);
+  line-height: 16px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.dag-node-checks-value {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.dag-node-checks-text {
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: var(--font-paragraph-weight);
+  line-height: 16px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Border Overlay */
+.dag-node-border {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--spacing-sm);
+  pointer-events: none;
+}
+
+.dag-node-border.selected {
+  border: 2px solid var(--action-primary-background-default);
+}
+
+/* Status Badge */
+.dag-node-badge {
+  position: absolute;
+  bottom: -24px;
+  right: 8px;
+  font-family: var(--font-family-text);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--text-secondary);
+  background-color: var(--background-primary);
+  padding: 2px 6px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* React Flow customization */
+.react-flow__node {
+  font-family: var(--font-family-text);
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  text-align: left !important;
+}
+
+/* Remove default React Flow selection outline */
+.react-flow__node.selected,
+.react-flow__node.selected .dag-node-wrapper,
+.react-flow__node.selecting,
+.react-flow__node:focus,
+.react-flow__node:focus-visible {
+  outline: none !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.react-flow__node.selected::before,
+.react-flow__node::after {
+  display: none !important;
+}
+
+/* Ensure all node types are styled the same */
+.react-flow__node-source,
+.react-flow__node-transform,
+.react-flow__node-output {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.react-flow__node:hover .react-flow__handle {
+  opacity: 1;
+}
+
+.react-flow__edge-path {
+  stroke: var(--border);
+  stroke-width: 3;
+}
+
+.react-flow__edge.animated .react-flow__edge-path {
+  stroke-dasharray: 5;
+  animation: dashdraw 0.5s linear infinite;
+}
+
+@keyframes dashdraw {
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+
+.react-flow__controls {
+  bottom: 16px;
+  left: 16px;
+}
+
+.react-flow__minimap {
+  bottom: var(--spacing-md);
+  right: var(--spacing-md);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius-sm);
+}
+
+.react-flow__controls-button {
+  background-color: var(--background-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius-sm);
+  width: 32px;
+  height: 32px;
+}
+
+.react-flow__controls-button:hover {
+  background-color: var(--table-background-unselected-hover);
+}

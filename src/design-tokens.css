@@ -1,0 +1,390 @@
+/* Design Tokens from Figma - Du Bois Design System */
+
+:root {
+  /* Text Colors */
+  --text-primary: #11171c;
+  --text-secondary: #5f7281;
+  --text-placeholder: #5f7281;
+  --text-validation-danger: #c82d4c;
+  --text-validation-warning: #be501e;
+  --text-validation-success: #277c43;
+
+  /* Background Colors */
+  --background-primary: #ffffff;
+  --background-secondary: #f6f7f9;
+  --background-danger: #fff5f7;
+  --background-warning: #fff9eb;
+
+  /* Border Colors */
+  --border: #d1d9e1;
+  --border-danger: #fbd0d8;
+  --border-warning: #f8d4a5;
+
+  /* Action Colors - Primary */
+  --action-primary-background-default: #2272b4;
+  --action-primary-background-hover: #0e538b;
+  --action-primary-background-press: #04355d;
+  --action-primary-text: #ffffff;
+  --action-primary-icon: #ffffff;
+
+  /* Action Colors - Default */
+  --action-default-background-default: transparent;
+  --action-default-background-hover: rgba(34, 114, 180, 0.08);
+  --action-default-background-press: rgba(34, 114, 180, 0.16);
+  --action-default-text-default: #11171c;
+  --action-default-text-hover: #0e538b;
+  --action-default-text-press: #04355d;
+  --action-default-border-default: #c0cdd8;
+  --action-default-border-hover: #2272b4;
+  --action-default-border-press: #04355d;
+  --action-default-border-focus: #2272b4;
+  --action-default-icon-default: #445461;
+  --action-default-icon-hover: #0e538b;
+  --action-default-icon-press: #04355d;
+
+  /* Action Colors - Tertiary */
+  --action-tertiary-background-default: transparent;
+  --action-tertiary-background-hover: rgba(34, 114, 180, 0.08);
+  --action-tertiary-background-press: rgba(34, 114, 180, 0.16);
+  --action-tertiary-text-default: #2272b4;
+  --action-tertiary-text-hover: #0e538b;
+  --action-tertiary-text-press: #04355d;
+  --action-tertiary-icon-default: #2272b4;
+
+  /* Action Colors - Disabled */
+  --action-disabled-text: #92a4b3;
+  --action-disabled-border: #d1d9e1;
+  --action-disabled-background: #e8ecf0;
+
+  /* Action Colors - Danger Primary */
+  --action-danger-primary-text: #ffffff;
+  --action-danger-primary-background-default: #c82d4c;
+  --action-danger-primary-background-hover: #9e102c;
+  --action-danger-primary-background-press: #630316;
+
+  /* Action Colors - Link */
+  --action-link-default: #2272b4;
+
+  /* Table Colors */
+  --table-background-selected-default: rgba(68, 83, 95, 0.08);
+  --table-background-unselected-hover: rgba(68, 83, 95, 0.04);
+  --table-background-unselected-default: #ffffff;
+
+  /* Tag Colors */
+  --tag-background-default: rgba(0, 0, 59, 0.05);
+  --tag-text-default: #11171c;
+  --tag-icon-default: #445461;
+
+  --tag-background-charcoal: #37444f;
+  --tag-text-charcoal: #e8ecf0;
+  --tag-icon-charcoal: #92a4b3;
+
+  --tag-background-lemon: rgba(255, 191, 1, 0.18);
+  --tag-text-lemon: #4f3422;
+  --tag-lemon: #facb66;
+
+  --tag-background-lime: rgba(2, 179, 2, 0.08);
+  --tag-text-lime: #203c25;
+  --tag-icon-lime: #227534;
+
+  --tag-background-teal: rgba(2, 192, 150, 0.09);
+  --tag-text-teal: #0d3d38;
+  --tag-icon-teal: #00776b;
+
+  --tag-background-turquoise: rgba(2, 192, 213, 0.09);
+  --tag-text-turquoise: #0d3c48;
+  --tag-icon-turquoise: #00708d;
+
+  --tag-background-indigo: rgba(1, 68, 255, 0.06);
+  --tag-text-indigo: #101d46;
+  --tag-icon-indigo: #3451b2;
+
+  --tag-background-purple: rgba(59, 0, 255, 0.05);
+  --tag-text-purple: #2f265f;
+  --tag-icon-purple: #5746af;
+
+  --tag-background-pink: rgba(240, 1, 150, 0.06);
+  --tag-text-pink: #651249;
+  --tag-icon-pink: #c41c87;
+
+  --tag-background-coral: rgba(240, 0, 64, 0.06);
+  --tag-text-coral: #64172b;
+  --tag-icon-coral: #ca244e;
+
+  --tag-background-brown: rgba(171, 86, 2, 0.08);
+  --tag-text-brown: #3e332e;
+  --tag-icon-brown: #815e46;
+
+  /* Grey Scale */
+  --grey-500: #5f7281;
+  --grey-white: #ffffff;
+
+  /* Primary Colors */
+  --blue-500: #4299e0;
+  --yellow-500: #de7921;
+  --green-500: #3caa60;
+  --red-600: #c82d4c;
+  --secondary-indigo: #434a93;
+
+  /* Black Alpha Values */
+  --black-alpha-02: rgba(0, 0, 0, 0.02);
+  --black-alpha-05: rgba(0, 0, 0, 0.05);
+  --black-alpha-08: rgba(0, 0, 0, 0.08);
+  --black-alpha-13: rgba(0, 0, 0, 0.13);
+  --black-alpha-26: rgba(0, 0, 0, 0.26);
+  --black-alpha-45: rgba(0, 0, 0, 0.45);
+  --black-alpha-61: rgba(0, 0, 0, 0.61);
+  --black-alpha-87: rgba(0, 0, 0, 0.87);
+
+  /* Spacing */
+  --spacing-0: 0;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-3: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-10: 40px;
+  --spacing-24: 96px;
+
+  /* Border Radius */
+  --border-radius-0: 0;
+  --border-radius-sm: 4px;
+  --border-radius-lg: 12px;
+  --border-radius-full: 999px;
+
+  /* Tooltip */
+  --tooltip-background: #11171c;
+
+  /* Skeleton */
+  --skeleton: rgba(144, 164, 181, 0.16);
+
+  /* Typography - Font Families */
+  --font-family-display: 'SF Pro Display', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-family-text: 'SF Pro Text', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-family-mono: 'SF Mono', 'Monaco', 'Consolas', monospace;
+
+  /* Typography - Title 2 */
+  --font-title-2-family: var(--font-family-display);
+  --font-title-2-size: 24px;
+  --font-title-2-weight: 600;
+  --font-title-2-line-height: 36px;
+
+  /* Typography - Title 3 */
+  --font-title-3-family: var(--font-family-display);
+  --font-title-3-size: 18px;
+  --font-title-3-weight: 600;
+  --font-title-3-line-height: 24px;
+
+  /* Typography - Title 4 */
+  --font-title-4-family: var(--font-family-text);
+  --font-title-4-size: 13px;
+  --font-title-4-weight: 600;
+  --font-title-4-line-height: 20px;
+
+  /* Typography - Title 5 */
+  --font-title-5-family: var(--font-family-text);
+  --font-title-5-size: 13px;
+  --font-title-5-weight: 500;
+  --font-title-5-line-height: 20px;
+
+  /* Typography - Bold */
+  --font-bold-family: var(--font-family-text);
+  --font-bold-size: 13px;
+  --font-bold-weight: 600;
+  --font-bold-line-height: 20px;
+
+  /* Typography - Paragraph */
+  --font-paragraph-family: var(--font-family-text);
+  --font-paragraph-size: 13px;
+  --font-paragraph-weight: 400;
+  --font-paragraph-line-height: 20px;
+
+  /* Typography - Hint */
+  --font-hint-family: var(--font-family-text);
+  --font-hint-size: 12px;
+  --font-hint-weight: 400;
+  --font-hint-line-height: 16px;
+}
+
+/* Typography Helper Classes */
+.title-2 {
+  font-family: var(--font-title-2-family);
+  font-size: var(--font-title-2-size);
+  font-weight: var(--font-title-2-weight);
+  line-height: var(--font-title-2-line-height);
+}
+
+.title-3 {
+  font-family: var(--font-title-3-family);
+  font-size: var(--font-title-3-size);
+  font-weight: var(--font-title-3-weight);
+  line-height: var(--font-title-3-line-height);
+}
+
+.title-4 {
+  font-family: var(--font-title-4-family);
+  font-size: var(--font-title-4-size);
+  font-weight: var(--font-title-4-weight);
+  line-height: var(--font-title-4-line-height);
+}
+
+.title-5 {
+  font-family: var(--font-title-5-family);
+  font-size: var(--font-title-5-size);
+  font-weight: var(--font-title-5-weight);
+  line-height: var(--font-title-5-line-height);
+}
+
+.text-bold {
+  font-family: var(--font-bold-family);
+  font-size: var(--font-bold-size);
+  font-weight: var(--font-bold-weight);
+  line-height: var(--font-bold-line-height);
+}
+
+.text-paragraph {
+  font-family: var(--font-paragraph-family);
+  font-size: var(--font-paragraph-size);
+  font-weight: var(--font-paragraph-weight);
+  line-height: var(--font-paragraph-line-height);
+}
+
+.text-hint {
+  font-family: var(--font-hint-family);
+  font-size: var(--font-hint-size);
+  font-weight: var(--font-hint-weight);
+  line-height: var(--font-hint-line-height);
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  /* Text Colors - Dark Mode */
+  --text-primary: #e8ecf0;
+  --text-secondary: #92a4b3;
+  --text-placeholder: #92a4b3;
+  --text-validation-danger: #ff6b85;
+  --text-validation-warning: #ff9f5a;
+  --text-validation-success: #5dc282;
+
+  /* Background Colors - Dark Mode */
+  --background-primary: #1a1f25;
+  --background-secondary: #252b33;
+  --background-danger: #3d1f26;
+  --background-warning: #3d2f1f;
+
+  /* Border Colors - Dark Mode */
+  --border: #37444f;
+  --border-danger: #6b2b3a;
+  --border-warning: #6b4f2b;
+
+  /* Action Colors - Primary - Dark Mode */
+  --action-primary-background-default: #4299e0;
+  --action-primary-background-hover: #5aaef0;
+  --action-primary-background-press: #72c3ff;
+  --action-primary-text: #ffffff;
+  --action-primary-icon: #ffffff;
+
+  /* Action Colors - Default - Dark Mode */
+  --action-default-background-default: transparent;
+  --action-default-background-hover: rgba(66, 153, 224, 0.12);
+  --action-default-background-press: rgba(66, 153, 224, 0.20);
+  --action-default-text-default: #e8ecf0;
+  --action-default-text-hover: #5aaef0;
+  --action-default-text-press: #72c3ff;
+  --action-default-border-default: #5f7281;
+  --action-default-border-hover: #4299e0;
+  --action-default-border-press: #72c3ff;
+  --action-default-border-focus: #4299e0;
+  --action-default-icon-default: #92a4b3;
+  --action-default-icon-hover: #5aaef0;
+  --action-default-icon-press: #72c3ff;
+
+  /* Action Colors - Tertiary - Dark Mode */
+  --action-tertiary-background-default: transparent;
+  --action-tertiary-background-hover: rgba(66, 153, 224, 0.12);
+  --action-tertiary-background-press: rgba(66, 153, 224, 0.20);
+  --action-tertiary-text-default: #4299e0;
+  --action-tertiary-text-hover: #5aaef0;
+  --action-tertiary-text-press: #72c3ff;
+  --action-tertiary-icon-default: #4299e0;
+
+  /* Action Colors - Disabled - Dark Mode */
+  --action-disabled-text: #5f7281;
+  --action-disabled-border: #37444f;
+  --action-disabled-background: #2d3540;
+
+  /* Action Colors - Danger Primary - Dark Mode */
+  --action-danger-primary-text: #ffffff;
+  --action-danger-primary-background-default: #d94760;
+  --action-danger-primary-background-hover: #e55c74;
+  --action-danger-primary-background-press: #ff7188;
+
+  /* Action Colors - Link - Dark Mode */
+  --action-link-default: #4299e0;
+
+  /* Table Colors - Dark Mode */
+  --table-background-selected-default: rgba(144, 164, 181, 0.12);
+  --table-background-unselected-hover: rgba(144, 164, 181, 0.06);
+  --table-background-unselected-default: #1a1f25;
+
+  /* Tag Colors - Dark Mode */
+  --tag-background-default: rgba(255, 255, 255, 0.08);
+  --tag-text-default: #e8ecf0;
+  --tag-icon-default: #92a4b3;
+
+  --tag-background-charcoal: #5f7281;
+  --tag-text-charcoal: #1a1f25;
+  --tag-icon-charcoal: #37444f;
+
+  --tag-background-lemon: rgba(255, 191, 1, 0.25);
+  --tag-text-lemon: #ffeab3;
+  --tag-lemon: #facb66;
+
+  --tag-background-lime: rgba(2, 179, 2, 0.20);
+  --tag-text-lime: #b3f5c3;
+  --tag-icon-lime: #5dc282;
+
+  --tag-background-teal: rgba(2, 192, 150, 0.20);
+  --tag-text-teal: #b3f5e3;
+  --tag-icon-teal: #5dd9c3;
+
+  --tag-background-turquoise: rgba(2, 192, 213, 0.20);
+  --tag-text-turquoise: #b3f0f5;
+  --tag-icon-turquoise: #5de0f0;
+
+  --tag-background-indigo: rgba(1, 68, 255, 0.15);
+  --tag-text-indigo: #c3d1ff;
+  --tag-icon-indigo: #7a9aff;
+
+  --tag-background-purple: rgba(59, 0, 255, 0.15);
+  --tag-text-purple: #d1c3ff;
+  --tag-icon-purple: #a38aff;
+
+  --tag-background-pink: rgba(240, 1, 150, 0.15);
+  --tag-text-pink: #ffc3e8;
+  --tag-icon-pink: #ff7ac9;
+
+  --tag-background-coral: rgba(240, 0, 64, 0.15);
+  --tag-text-coral: #ffc3d1;
+  --tag-icon-coral: #ff7a95;
+
+  --tag-background-brown: rgba(171, 86, 2, 0.20);
+  --tag-text-brown: #f5d9c3;
+  --tag-icon-brown: #d9a873;
+
+  /* Tooltip - Dark Mode */
+  --tooltip-background: #37444f;
+
+  /* Skeleton - Dark Mode */
+  --skeleton: rgba(144, 164, 181, 0.08);
+
+  /* White Alpha Values for Dark Mode */
+  --white-alpha-02: rgba(255, 255, 255, 0.02);
+  --white-alpha-05: rgba(255, 255, 255, 0.05);
+  --white-alpha-08: rgba(255, 255, 255, 0.08);
+  --white-alpha-13: rgba(255, 255, 255, 0.13);
+  --white-alpha-26: rgba(255, 255, 255, 0.26);
+  --white-alpha-45: rgba(255, 255, 255, 0.45);
+  --white-alpha-61: rgba(255, 255, 255, 0.61);
+  --white-alpha-87: rgba(255, 255, 255, 0.87);
+}

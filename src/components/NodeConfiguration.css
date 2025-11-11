@@ -1,0 +1,212 @@
+.node-configuration {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.config-header {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.config-title {
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.config-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+}
+
+.config-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.config-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.config-section-title {
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.config-fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.config-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.config-label {
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.config-value {
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+  color: var(--text-primary);
+  padding: var(--spacing-sm);
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+}
+
+.config-value-code {
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Courier New', monospace;
+  font-size: 12px;
+}
+
+/* Join Configuration */
+.config-join {
+  padding: var(--spacing-sm);
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Filter Configuration */
+.config-filter {
+  padding: var(--spacing-sm);
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+}
+
+.config-filter-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+}
+
+.config-operator {
+  padding: 2px 6px;
+  background-color: var(--tag-background-default);
+  color: var(--text-primary);
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-hint-size);
+  font-weight: 600;
+}
+
+/* Tags for Group By */
+.config-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.config-tag {
+  padding: 4px 8px;
+  background-color: var(--tag-background-default);
+  color: var(--text-primary);
+  border-radius: var(--border-radius-sm);
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Aggregation Configuration */
+.config-aggregation {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+}
+
+.config-agg-function {
+  padding: 4px 8px;
+  background-color: var(--tag-background-indigo);
+  color: var(--tag-text-indigo);
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.config-agg-arrow {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.config-agg-details {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  font-family: var(--font-family-text);
+  font-size: var(--font-paragraph-size);
+}
+
+.config-agg-as {
+  color: var(--text-secondary);
+  font-size: var(--font-hint-size);
+  font-style: italic;
+}
+
+.config-agg-alias {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Computed Columns */
+.config-computed {
+  padding: var(--spacing-sm);
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+}
+
+.config-case {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--spacing-sm);
+  background-color: var(--background-primary);
+  border-radius: var(--border-radius-sm);
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Courier New', monospace;
+  font-size: 11px;
+}
+
+.config-case-when,
+.config-case-else {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.config-case-keyword {
+  color: #0e538b;
+  font-weight: 600;
+}

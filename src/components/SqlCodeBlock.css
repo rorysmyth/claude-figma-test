@@ -1,0 +1,126 @@
+.sql-code-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background-color: var(--background-secondary);
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.sql-code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm);
+  border-bottom: 1px solid var(--border);
+  background-color: var(--background-primary);
+}
+
+.sql-code-label {
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sql-copy-button {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius-sm);
+  transition: all 0.2s;
+}
+
+.sql-copy-button:hover {
+  background-color: var(--table-background-unselected-hover);
+  color: var(--text-primary);
+}
+
+.sql-code-content {
+  position: relative;
+  min-height: 100px;
+  max-height: 400px;
+  overflow: auto;
+}
+
+.sql-code-pre {
+  margin: 0;
+  padding: var(--spacing-md);
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Courier New', monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+.sql-code {
+  color: var(--text-primary);
+  white-space: pre;
+  display: block;
+}
+
+/* SQL Syntax Highlighting */
+.sql-keyword {
+  color: #0e538b;
+  font-weight: 600;
+}
+
+.sql-string {
+  color: #277c43;
+}
+
+.sql-number {
+  color: #be501e;
+}
+
+.sql-comment {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* Fade effect for collapsed view */
+.sql-code-fade {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, var(--background-secondary));
+  pointer-events: none;
+}
+
+.sql-toggle-button {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border);
+  padding: var(--spacing-sm);
+  cursor: pointer;
+  color: var(--action-tertiary-text-default);
+  font-family: var(--font-family-text);
+  font-size: var(--font-hint-size);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.sql-toggle-button:hover {
+  background-color: var(--action-tertiary-background-hover);
+  color: var(--action-tertiary-text-hover);
+}
+
+.sql-toggle-button svg {
+  width: 12px;
+  height: 12px;
+}
