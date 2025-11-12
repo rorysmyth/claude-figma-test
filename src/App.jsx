@@ -16,7 +16,6 @@ export default function App() {
 
   return (
     <div className="app">
-      <ThemeToggle />
       <div className="app-header">
         <div className="header-left">
           <h1 className="app-title">ETL Project</h1>
@@ -24,6 +23,7 @@ export default function App() {
           <span className="breadcrumb">salesforce_pipeline</span>
         </div>
         <div className="header-right">
+          <ThemeToggle />
           <button className="header-button secondary">Export</button>
           <button className="header-button primary">Run All</button>
         </div>
